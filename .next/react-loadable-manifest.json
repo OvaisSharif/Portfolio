@@ -1,0 +1,20 @@
+{
+  "app/about/page.jsx -> @/components/AceternityGlobe": {
+    "id": "app/about/page.jsx -> @/components/AceternityGlobe",
+    "files": [
+      "static/chunks/_app-pages-browser_src_components_AceternityGlobe_jsx.js"
+    ]
+  },
+  "components/AceternityGlobe.jsx -> @/components/Globe3D": {
+    "id": "components/AceternityGlobe.jsx -> @/components/Globe3D",
+    "files": [
+      "static/chunks/_app-pages-browser_src_components_Globe3D_jsx.js"
+    ]
+  },
+  "components/ui/3d-globe.jsx -> @/components/Globe3D": {
+    "id": "components/ui/3d-globe.jsx -> @/components/Globe3D",
+    "files": [
+      "static/chunks/_app-pages-browser_src_components_Globe3D_jsx.js"
+    ]
+  }
+}
